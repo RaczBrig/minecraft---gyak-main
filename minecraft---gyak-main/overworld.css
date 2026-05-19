@@ -1,0 +1,108 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("minecraft/kepek/overworld/dirt.png")
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "as n n"
+    "as ar ar"
+    "f f f";
+    gap: 20px;
+}
+
+header{
+    grid-area: h;
+    text-align: center;
+}
+
+#minecraft_logo img{
+    max-width: 50%;
+}
+
+nav{
+    grid-area: n;
+    background-color: green;
+    border:3px solid black;
+    font-family: "SajatFont", sans-serif;
+ 
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 10px;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-size: larger;
+}
+
+nav li:hover{
+    background-color: rgb(1, 160, 1);
+}
+
+aside{
+    grid-area: as;
+    background-image: url("minecraft/kepek/bright_stone.png");
+    border:3px solid black;
+}
+
+aside ul{
+    list-style-type: none;
+}
+
+aside li{
+    padding: 5px;
+}
+
+aside a{
+    background-color: gray;
+    text-decoration: none;
+    font-size: larger;
+}
+
+article{
+    grid-area: ar;
+    background-image: url("minecraft/kepek/bright_stone.png");
+    border:3px solid black;
+}
+
+footer{
+    grid-area: f;
+    background-image: url("minecraft/kepek/bright_stone.png");
+    border:3px solid black;
+    text-align: center;
+}
+
+@font-face {
+    font-family: "SajatFont";
+    src: url("minecraft/fontok/MinecraftRegular-Bmg3.otf") format("opentype");
+}
+
+
+@media (max-width: 700px){
+    main{
+        display:grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+}
